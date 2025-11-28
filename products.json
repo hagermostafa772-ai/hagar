@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "name": "Casual T-Shirt",
+    "price": 19.99,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=400&q=80",
+    "description": "Comfortable cotton T-shirt for everyday wear.",
+    "category": "Clothing"
+  },
+  {
+    "id": 2,
+    "name": "Denim Jeans",
+    "price": 45.5,
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=80",
+    "description": "Stylish blue jeans for casual outings.",
+    "category": "Clothing"
+  },
+
+  {
+    "id": 4,
+    "name": "Leather Jacket",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=400&q=80",
+    "description": "Premium leather jacket for a bold look.",
+    "category": "Clothing"
+  },
+  {
+    "id": 5,
+    "name": "Smart Watch",
+    "price": 150.0,
+    "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=400&q=80",
+    "description": "Track your fitness and notifications easily.",
+    "category": "Electronics"
+  },
+  {
+    "id": 6,
+    "name": "Wireless Headphones",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=400&q=80",
+    "description": "Noise-cancelling over-ear headphones.",
+    "category": "Electronics"
+  },
+  {
+    "id": 7,
+    "name": "Sunglasses",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=400&q=80",
+    "description": "Protect your eyes in style with UV protection.",
+    "category": "Accessories"
+  },
+  {
+    "id": 8,
+    "name": "Backpack",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1514474959185-147aef3d1670?auto=format&fit=crop&w=400&q=80",
+    "description": "Spacious backpack for travel or school.",
+    "category": "Accessories"
+  },
+  {
+    "id": 9,
+    "name": "Formal Shoes",
+    "price": 99.99,
+    "image": "https://images.unsplash.com/photo-1581605405669-99c0b4b16854?auto=format&fit=crop&w=400&q=80",
+    "description": "Elegant leather shoes for formal occasions.",
+    "category": "Footwear"
+  },
+  {
+    "id": 10,
+    "name": "Hoodie",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=400&q=80",
+    "description": "Warm and cozy hoodie for cool weather.",
+    "category": "Clothing"
+  },
+  {
+    "id": 11,
+    "name": "Laptop",
+    "price": 799.99,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=400&q=80",
+    "description": "High-performance laptop for work and gaming.",
+    "category": "Electronics"
+  },
+  {
+    "id": 12,
+    "name": "Tablet",
+    "price": 299.99,
+    "image": "https://images.unsplash.com/photo-1580894894513-01b8c3c7f26d?auto=format&fit=crop&w=400&q=80",
+    "description": "Portable tablet with vibrant display.",
+    "category": "Electronics"
+  },
+  {
+    "id": 13,
+    "name": "Camera",
+    "price": 499.99,
+    "image": "https://images.unsplash.com/photo-1519183071298-a2962e402c30?auto=format&fit=crop&w=400&q=80",
+    "description": "Capture your memories with a high-quality lens.",
+    "category": "Electronics"
+  },
+  {
+    "id": 14,
+    "name": "Water Bottle",
+    "price": 15.99,
+    "image": "https://images.unsplash.com/photo-1571687949920-e9b43fd6b29c?auto=format&fit=crop&w=400&q=80",
+    "description": "Eco-friendly stainless steel water bottle.",
+    "category": "Accessories"
+  },
+  {
+    "id": 15,
+    "name": "Desk Lamp",
+    "price": 25.99,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=400&q=80",
+    "description": "LED desk lamp with adjustable brightness.",
+    "category": "Home"
+  },
+  {
+    "id": 16,
+    "name": "Office Chair",
+    "price": 179.99,
+    "image": "https://images.unsplash.com/photo-1601972599720-b2cf0e84f1c7?auto=format&fit=crop&w=400&q=80",
+    "description": "Ergonomic office chair with lumbar support.",
+    "category": "Home"
+  },
+  {
+    "id": 17,
+    "name": "Bluetooth Speaker",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1585386959984-a41552231693?auto=format&fit=crop&w=400&q=80",
+    "description": "Portable speaker with deep bass sound.",
+    "category": "Electronics"
+  },
+  {
+    "id": 18,
+    "name": "Cap",
+    "price": 14.99,
+    "image": "https://images.unsplash.com/photo-1580719501909-6ab2efbaf953?auto=format&fit=crop&w=400&q=80",
+    "description": "Cool baseball cap for sun protection.",
+    "category": "Accessories"
+  },
+  {
+    "id": 19,
+    "name": "Watch",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=400&q=80",
+    "description": "Elegant wristwatch with leather strap.",
+    "category": "Accessories"
+  },
+  {
+    "id": 20,
+    "name": "Gaming Mouse",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9f5?auto=format&fit=crop&w=400&q=80",
+    "description": "RGB gaming mouse with high DPI precision.",
+    "category": "Electronics"
+  }
+]
